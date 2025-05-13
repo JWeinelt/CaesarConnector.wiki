@@ -1,0 +1,1 @@
+Please head to [the main wiki](https://github.com/JWeinelt/Caesar/wiki) to get information about Caesar.
